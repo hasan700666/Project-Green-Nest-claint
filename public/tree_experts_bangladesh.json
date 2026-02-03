@@ -1,0 +1,48 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. S. M. Feroz",
+    "designation": "Professor, Forestry and Wood Technology Discipline",
+    "institution": "Khulna University, Bangladesh",
+    "expertise": [
+      "Forest structure",
+      "Species composition",
+      "Mangrove ecosystems",
+      "Biodiversity",
+      "Biomass modelling"
+    ],
+    "specialization": "Mangrove forest ecology and biomass modeling",
+    "profileUrl": "https://ku.ac.bd/discipline/fwt/faculty/ferozsm",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAXlcHSIpSpV4yI9z0iLk-Plc0cVzS72E-cg&s"
+  },
+  {
+    "id": 2,
+    "name": "Dr. Md. Nabiul Islam Khan",
+    "designation": "Associate Professor, Forestry and Wood Technology Discipline",
+    "institution": "Khulna University, Bangladesh",
+    "expertise": [
+      "Forest biomass inventory",
+      "Carbon assessment",
+      "Forest dynamics modelling",
+      "Sundarbans forest ecology"
+    ],
+    "specialization": "Carbon stock assessment and forest dynamics in the Sundarbans",
+    "profileUrl": "https://ku.ac.bd/discipline/fwt/faculty/mnikhan",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRMcDgVGcvYRafUzS8oAul2x1oDcbAnvcEpw&s"
+  },
+  {
+    "id": 3,
+    "name": "Dr. Md. Abiar Rahman",
+    "designation": "Country Representative & Liaison Scientist",
+    "institution": "CIFOR-ICRAF, Bangladesh",
+    "expertise": [
+      "Agroforestry",
+      "Sustainable land use",
+      "Forest management",
+      "Tree integration in farming systems"
+    ],
+    "specialization": "Agroforestry systems and sustainable tree-based land use",
+    "profileUrl": "https://www.cifor-icraf.org/staff/md-abiar-rahman-3/",
+    "image": "https://www.cifor-icraf.org/staff-profile-pictures/MG12801.png"
+  }
+]

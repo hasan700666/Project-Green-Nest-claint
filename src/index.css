@@ -1,0 +1,71 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.carouselMHAM{
+    border-left: 10px solid #f8f8ec;
+    overflow: hidden; 
+    display: flex;
+}
+
+
+.groupMHAM{
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    animation: scrollMHAM 15s linear infinite; 
+    padding-right: 1em;
+}
+
+.cardMHAM{
+    flex: 0 0 5em;
+    height: 5em;
+    font-size: 3em;
+    text-align: center;
+    align-content: center;
+    padding-right: 1em;
+}
+
+
+.carouselMHAM2{
+    border-left: 10px solid #f8f8ec;
+    overflow: hidden; 
+    display: flex;
+}
+
+
+.groupMHAM2{
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    animation: scrollMHAM2 15s linear infinite; 
+    padding-right: 1em;
+}
+
+.cardMHAM2{
+    flex: 0 0 5em;
+    height: 5em;
+    font-size: 3em;
+    text-align: center;
+    align-content: center;
+    padding-left: 1em;
+}
+
+
+
+@keyframes scrollMHAM {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%); /* moves left */
+  }
+}
+
+@keyframes scrollMHAM2 {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0); /* moves left */
+  }
+}
